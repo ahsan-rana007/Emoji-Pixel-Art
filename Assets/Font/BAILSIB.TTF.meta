@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: dc9cd618755784b679a1e30e47eb4d07
+timeCreated: 1537969800
+licenseType: Free
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Bailey Sans ITC TT
+  fontNames:
+  - Bailey Sans ITC TT
+  fallbackFontReferences: []
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

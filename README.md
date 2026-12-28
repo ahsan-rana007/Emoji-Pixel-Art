@@ -1,6 +1,6 @@
-# Emoji Pixel Art
+# Simple Pixel Art
 
-▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Emoji-Pixel-Art/)**
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Simple-Pixel-Art/)**
 
 A color-by-number pixel-art coloring game built in Unity. Pick a picture from the categories, tap the numbered cells with the matching color, and complete emoji-style artwork — with hints, progress tracking and sharing when you finish.
 
